@@ -17,9 +17,14 @@ Add the following to the new `Bridging-Header.h` file:
 ```Objective-c
 #import <React/RCTBridge.h>
 #import <React/RCTBundleURLProvider.h>
-#import <React/RCTBridgeDelegate.h>
-#import <React/RCTRootView.h>
+
+#import <RCTDefaultReactNativeFactoryDelegate.h>
+#import <RCTReactNativeFactory.h>
+
+#import <ReactAppDependencyProvider/RCTAppDependencyProvider.h>
 ```
+
+`ReactShareViewController` starts React Native through `RCTReactNativeFactory`, so the Share Extension target needs React Native and `ReactAppDependencyProvider` from its Podfile (see the `ShareExtension` target in the [example Podfile](example/ios/Podfile)).
 
 ## Add React View Controller
 
