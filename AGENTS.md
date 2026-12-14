@@ -34,7 +34,7 @@ Currently synced to: **react-native-fs `bca99db`** (v2.38.2, React Native 0.85).
 
 - Plain native module (no TurboModule codegen, no `codegenConfig`); bob builds only the `module` and `typescript` targets.
 - No Windows target, so none of the react-native-windows parts of the example's Metro, Babel and `react-native.config.js` setup.
-- No CI and no pre-commit hooks.
+- CI is a single GitHub Actions workflow that runs `yarn check` (lint, typecheck, Jest) on pull requests. No pre-commit hooks.
 - `.prettierrc.js` has no `arrowParens: 'avoid'`.
 - The example app keeps its own devDependency list (only versions are aligned). The root keeps Jest unit tests, release-it, pod-install and the `start`/`ios`/`android`/`pods` scripts. The typecheck script is `typescript` and `test` runs Jest.
 - `react-native-builder-bob` and `react-native-monorepo-config` are root devDependencies only.
