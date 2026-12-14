@@ -39,6 +39,7 @@
     "test": "jest",
     "typescript": "tsc --noEmit",
     "lint": "eslint",
+    "check": "yarn lint && yarn typescript && yarn test",
     "prepare": "bob build",
     "release": "release-it",
     "example": "yarn workspace example",
