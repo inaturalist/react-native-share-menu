@@ -80,3 +80,6 @@ android/generated
 !.yarn/sdks
 !.yarn/versions
 
+
+# Jest coverage
+coverage/
