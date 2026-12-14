@@ -86,7 +86,7 @@
     "eslint-plugin-prettier": "^5.5.4",
     "jest": "^28.1.1",
     "pod-install": "^0.1.0",
-    "prettier": "^3.0.3",
+    "prettier": "^3.8.2",
     "react": "19.2.3",
     "react-native": "0.85.3",
     "react-native-builder-bob": "^0.41.0",
