@@ -14,9 +14,14 @@ const Share = () => {
   const [sending, setSending] = useState(false);
 
   useEffect(() => {
-    ShareMenuReactView.data().then(({ mimeType, data }) => {
-      setSharedData(data);
-      setSharedMimeType(mimeType);
+    ShareMenuReactView.data().then(({ data }) => {
+      // Returned data is an array of items we take the first one as an example
+      const item = data?.[0];
+      if (!item) {
+        return;
+      }
+      setSharedData(item.data);
+      setSharedMimeType(item.mimeType);
     });
   }, []);
 
