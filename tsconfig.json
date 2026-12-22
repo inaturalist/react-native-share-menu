@@ -4,6 +4,7 @@
   "exclude": ["**/node_modules", "**/Pods"],
   "compilerOptions": {
     "rootDir": ".",
+    "customConditions": ["react-native-share-menu-source", "react-native"],
     "paths": {
       "react-native-share-menu": ["./src/index"]
     },
