@@ -19,6 +19,10 @@ for any bug fixes.
 in case of vulnerabilities.
 
 ## [Unreleased] - YYYY-MM-DD
+### Changed
+- Updated example app and dev dependencies to React Native 0.86.3
+- Android: the library is compiled for Java 17 instead of 1.8
+- The `exports` entry that points at `src/` uses the condition `react-native-share-menu-source` instead of `source`
 ## [7.1.3] - 2026-03-17
 ### Added
 - Opt-in mode of auto-continue to immediately open the app without any UI
