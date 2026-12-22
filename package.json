@@ -51,7 +51,7 @@
   "workspaces": [
     "example"
   ],
-  "packageManager": "yarn@4.13.0",
+  "packageManager": "yarn@4.18.0",
   "keywords": [
     "react-component",
     "react-native",
