@@ -20,8 +20,9 @@ in case of vulnerabilities.
 
 ## [Unreleased] - YYYY-MM-DD
 ### Changed
-- Updated example app and dev dependencies to React Native 0.86.3
+- Updated example app and dev dependencies to React Native 0.87.1
 - Android: the library is compiled for Java 17 instead of 1.8
+- Android: apps that do not set their own version build the library with compile SDK 37
 - The `exports` entry that points at `src/` uses the condition `react-native-share-menu-source` instead of `source`
 ## [7.1.3] - 2026-03-17
 ### Added
