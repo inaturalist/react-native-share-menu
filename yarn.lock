@@ -3943,7 +3943,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:^19.2.17":
+"@types/react@npm:^19.2.18":
   version: 19.3.4
   resolution: "@types/react@npm:19.3.4"
   dependencies:
@@ -6699,7 +6699,7 @@ __metadata:
     "@react-native/metro-config": "npm:0.87.1"
     "@react-native/typescript-config": "npm:0.87.1"
     "@types/jest": "npm:^29.5.13"
-    "@types/react": "npm:^19.2.17"
+    "@types/react": "npm:^19.2.18"
     "@types/react-test-renderer": "npm:^19.1.0"
     eslint: "npm:^8.57.1"
     jest: "npm:^29.6.3"
@@ -11006,7 +11006,7 @@ __metadata:
     "@react-native/typescript-config": "npm:0.87.1"
     "@release-it/conventional-changelog": "npm:^9.0.2"
     "@types/jest": "npm:^29.5.13"
-    "@types/react": "npm:^19.2.17"
+    "@types/react": "npm:^19.2.18"
     eslint: "npm:^9.39.5"
     eslint-config-prettier: "npm:^10.1.8"
     eslint-plugin-ft-flow: "npm:^3.0.11"
